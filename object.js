@@ -177,4 +177,79 @@
 // for(let key in company.address){
 //     console.log(`${key}: ${company.address[key]}`);
 // };
-// 17.
+// // 17.
+// var profile={
+//     name:"chirag",
+//     age:18,
+//     marks:90
+// };
+// var displayData=profile;
+// displayData.marks=95;
+// console.log(profile.marks)
+// console.log(displayData.marks)
+
+// // 18.
+// var s1={
+//     name:"harsh",
+//     marks:99
+// };
+// var s2={};
+// s2.name=s1.name;
+// s2.marks=s1.marks;
+// s2.marks=95
+// console.log(s1)
+// console.log(s2)
+
+// 19.
+// var s1={name: "chirag",marks:82};
+// var s2=Object.assign({},s1);
+// s2.marks=95;
+// console.log(s1.marks);
+
+// // 20.
+// var s3={...s1};
+// s3.name="Kabir";
+// console.log(s1.name)
+
+// // 20.
+// let arr1=["lavya","mayank","darshit"];
+// let arr2=arr1.slice();
+// arr2.push(40);
+// console.log(arr1);
+
+// // 21.
+// var arr3=[...arr1];
+// arr3[0]=99;
+// console.log(arr1);
+// console.log(arr2);
+// console.log(arr3);
+
+// // 22.
+// // to convert the javascript object to the json format.
+// var student={name: "sneha", marks:89};
+// var jsonStr=JSON.stringify(student);
+// console.log(jsonStr); 
+
+// // to convert it back to the javascript object.
+// var obj=JSON.parse(jsonStr);
+// console.log(obj);
+
+// //  ======================================================================================== //
+// // deep copy  and  shallow copy  
+
+// let original={
+//     name:"Priya",
+//     address:{
+//         city:"Surat"
+//     }
+// };
+// console.log(original.address.city);
+// // shallow copy
+// let shallow=Object.assign({},original);
+// shallow.address.city="Ahmedabad";
+// console.log(shallow.address.city);
+// // deep copy
+// var deep=JSON.parse(JSON.stringify(original));
+// deep.address.city="Rajkot";
+// console.log(original.address.city);
+// console.log(deep.address.city);
