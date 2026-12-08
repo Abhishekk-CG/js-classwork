@@ -33,5 +33,5 @@
 // };
 // console.log(greet("Abhi"))
 
-// 7. implicit function
-const greet=name=>"Hi "+name;
+// // 7. implicit function
+// const greet=name=>"Hi "+name;
