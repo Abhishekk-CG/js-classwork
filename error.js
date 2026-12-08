@@ -71,12 +71,26 @@
 // };
 // console.log("End");
 
-// 7.
+// // 7.
+// try{
+//     console.log(username);
+// }catch(err){
+//     console.log(err.message);
+//     throw err;
+// }finally{
+//     console.log("Cleanup Completed!")
+// };
+
+// 8.
 try{
-    console.log(username);
+    let input = prompt("Enter a valid number: ");
+    let num = Number(input);
+    if(input === null || input.trim() === "" || isNaN(num)){
+        throw new Error("Please enter a valid number");
+    }
+    console.log(num);
 }catch(err){
     console.log(err.message);
-    throw err;
-}finally{
-    console.log("Cleanup Completed!")
-}
+};
+
+// 9.
