@@ -253,3 +253,76 @@
 // deep.address.city="Rajkot";
 // console.log(original.address.city);
 // console.log(deep.address.city);
+
+// // 1.
+// const orders=[
+//     {
+//         orderId: 1,
+//         products: [
+//             {name: "Laptop",price: 50000, quantity: 1},
+//             {name: "Mouse", price: 500, quantity:2}
+//         ]
+//     },
+//     {
+//         orderId: 2,
+//         products: [
+//             {name: "Mobile",price: 20000, quantity: 2},
+//             {name: "Headphone", price: 2000, quantity:1}
+//         ]
+//     },
+// ];
+// let total=0
+// for(let i=0; i<orders.length; i++){
+//     for(let j=0; j<orders[i].products.length; j++){
+//         cost=orders[i].products[j].price*orders[i].products[j].quantity
+//         total+=cost
+//     };
+// };
+// console.log(total);
+
+// // 2.
+// const sales = [
+
+// { category: "Electronics", amount: 5000 },
+
+// { category: "Fashion", amount: 2000},
+
+// { category: "Electronics", amount: 3000 },
+
+// {category: "Fashion", amount: 4000 },
+
+// { category: "Food", amount: 1000 }
+
+// ];
+// let obj={};
+// for(let i=0; i<sales.length; i++){
+//     const category=sales[i].category;
+//     const amount=sales[i].amount;
+//     if(category in obj){
+//         obj[category]+= amount
+//     }else{
+//         obj[category] = amount
+//     };
+// };
+// console.log(obj);
+
+// // 3.
+// const employees = [
+//     {name: "Amit", department:"IT"},
+//     {name: "Rahul", department:"HR"},
+//     {name: "Priya", department:"IT"},
+//     {name: "Neha", department:"Sales"},
+//     {name: "Raj", department:"HR"},
+//     {name: "Karan", department:"IT"},
+// ];
+// let obje={};
+// for(let employee of employees){
+//     const name=employee.name
+//     const department=employee.department
+//     if(department in obje){
+//         obje[department].push(name)
+//     }else{
+//         obje[department]=[name]
+//     };
+// };
+// console.log(obje);
