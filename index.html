@@ -7,7 +7,7 @@
     <script src="error.js" defer></script>
 </head>
 <body>
-    <!-- <script>
+    <script>
         let emptyValue = null;
         console.log(typeof(emptyValue));
         let x=-Infinity;
@@ -89,12 +89,16 @@
         totalSongs%=arrange;
         console.log(totalSongs);
 
-        
+        var name="Abhishek";
+        var msg="Good Morning!"
 
+        var htmlCard=`
+        <h1>Hii ${name}</h1>
+        <p><b><em>${msg}</em></b></p>
+        `
+        document.body.innerHTML=htmlCard;
 
-
-
-
-    </script> -->
+    
+    </script>
 </body>
 </html>

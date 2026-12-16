@@ -94,3 +94,9 @@ try{
 };
 
 // 9.
+// 17.
+let productCard=`
+<div>
+    <p>This is Created by JAVASCRIPT</p>
+</div>`
+document.body.innerHTML=productCard
