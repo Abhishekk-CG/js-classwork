@@ -129,3 +129,80 @@
 // };
 // console.log(sum(10,20,30));
 
+// const name="arjun";
+// const age=19;
+// const student={
+//     name: name,
+//     age: age
+// };
+
+// const student1={
+//     name,age
+// };
+// console.log(student);
+// console.log(student1);
+
+// const student={
+//     greet: function(){
+//         console.log(`Hello chap! Wassupp`)
+//     }
+// };
+// console.log(student)
+
+// const student={
+//     greet(){
+//         console.log("Hello");
+//     }
+// }
+
+
+// const index=1
+// const key="score";
+// function getkey(){
+//     return "Status"
+// }
+// const student={
+//     [key]: 95,
+//     key: 18,
+//     ["item"+index]: "Laptop",
+//     [getkey()]: "Delivered"
+
+// };
+// console.log(student);
+
+// Combining All The Features:- 
+const name = "Arjun";
+const age = 19;
+const subject = "Maths";
+
+const student = {
+    name,
+    age,
+    [subject]: 90,
+    greet(){
+        return (`Hi, I am ${this.name}`);
+    }
+    
+};
+console.log(student);
+console.log(student.greet());
+
+
+// Practical use:- 
+// 1. Returning object from function:- 
+function getmarks(){
+    const math = 90;
+    const physics = 88;
+    const chemistry = 92;
+    return {math, physics, chemistry};
+};
+console.log(getmarks());
+
+// 2. Dynamic form fields:-
+const fieldName = "email";
+const formData={
+    [fieldName]: "abhishekk.cg@gmail.com",
+    submit: "Form submitted Successfully!",
+    timestamp: Date.now()
+};
+console.log(formData)
