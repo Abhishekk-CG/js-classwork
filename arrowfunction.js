@@ -101,3 +101,68 @@
 
 // console.log(card);
 
+// // 17.
+// const greet=(name)=>{
+//     console.log(`Hi ${name}!`)
+// };
+// greet("Abhi");
+
+// // 18.
+// const Greet=()=>{
+//     console.log("Hello students!")
+// };
+// Greet();
+
+// // 19.
+// const addition=(a,b)=>{
+//     return a+b
+// };
+// console.log(addition(8,9));
+
+// // 20.
+// // Implicit Function:-
+// const square = a => a*a;
+
+// // 21.
+// const color=['red','green','blue'];
+// color.forEach((color,index,arr)=>{
+//     console.log(color,index,arr)
+// });
+
+// // 22.
+// const numbers=[1,2,3,4,5];
+// const squares=numbers.map(num=>num*num);
+// console.log(squares);
+
+// // 23.
+// const fruits=['apple','banana','pear','guava'];
+// const result=fruits.map((fruit,index)=>{
+//     return fruit + "-" + index;
+// });
+// console.log(result)
+
+// // 24.
+// const numbers=[10,15,20,25,30];
+// const result=numbers.filter(num=>num>=20);
+// console.log(result);
+
+// // 25.
+// const cities = ["Ahmedabad", "Surat", "Rajkot", "Vadodara"];
+// const result = cities.filter((city,index,arr)=>{
+//     return index%2===0;
+// });
+// console.log(result);
+
+// //  26.
+// const person=['ram','shyam','radha','aadha','badha']
+// const filtered=person.filter(ele=>{
+//     return ele.length>=4
+// });
+// console.log(filtered);
+
+// // 27.
+// const person=['ram','shyam','radha','aadha','badha']
+// const reducedArray=person.reduce((acc, ele, ind, arr)=>{
+//     return acc + ind + " - " + ele + "\n";
+// },"");
+// console.log(reducedArray);
