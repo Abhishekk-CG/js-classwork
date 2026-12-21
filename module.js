@@ -52,3 +52,4 @@ book1.applyDiscount()
 
 console.log(book2.title)
 book1.applyDiscount()
+
